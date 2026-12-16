@@ -55,7 +55,7 @@ export default function Home() {
       <section
         id="projetos"
         aria-label="Selected projects"
-        className="hidden grid grid-cols-1 items-start gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3"
+        className="grid grid-cols-1 items-start gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3" 
       >
         {projects.map((project) => (
           <article key={project.slug} className="min-w-0">
