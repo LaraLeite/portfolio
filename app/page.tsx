@@ -1,14 +1,15 @@
+
 import Link from "next/link";
 
 const projects = [
   {
-    name: "Kinetik",
+    name: "DocBox",
     description:
-      "Trust, clarity and consistency for a growing healthcare platform",
-    tag: "4 YEAR PARTNERSHIP, 4 PRODUCT ECOSYSTEM",
-    image: "/projects/kinetik.jpg",
-    slug: "kinetik",
-    imageAlt: "Kinetik healthcare platform",
+      "Rethinking document management in public digital services",
+    tag: "DIGITAL DOCUMENT WALLET",
+    image: null,
+    slug: "docbox",
+    imageAlt: "DocBox digital document wallet",
   },
   {
     name: "Charted",
@@ -50,12 +51,11 @@ export default function Home() {
         </Link>
       </section>
 
-
       {/* Selected projects */}
       <section
         id="projetos"
         aria-label="Selected projects"
-        className="grid grid-cols-1 items-start gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3" 
+        className="grid grid-cols-1 items-start gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3"
       >
         {projects.map((project) => (
           <article key={project.slug} className="min-w-0">
@@ -65,12 +65,20 @@ export default function Home() {
               aria-label={`View ${project.name} project`}
               className="mb-5 block aspect-[4/3] overflow-hidden rounded-2xl bg-foreground/5"
             >
-              <img
-                src={project.image}
-                alt={project.imageAlt}
-                loading="lazy"
-                className="h-full w-full object-cover transition-transform duration-300 hover:scale-[1.02]"
-              />
+              {project.image ? (
+                <img
+                  src={project.image}
+                  alt={project.imageAlt}
+                  loading="lazy"
+                  className="h-full w-full object-cover transition-transform duration-300 hover:scale-[1.02]"
+                />
+              ) : (
+                <div className="flex h-full w-full items-center justify-center">
+                  <span className="text-2xl font-medium tracking-tight text-foreground/30">
+                    DocBox
+                  </span>
+                </div>
+              )}
             </Link>
 
             {/* Clickable project title */}
@@ -100,3 +108,4 @@ export default function Home() {
     </div>
   );
 }
+
