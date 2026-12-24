@@ -3,9 +3,9 @@ import Link from "next/link";
 
 const projects = [
   {
-    name: "DocBox",
+    name: "Rethinking document management in public digital services",
     description:
-      "Rethinking document management in public digital services",
+      "Improving document management and information sharing across citizens, public services and internal teams.",
     tag: "DIGITAL DOCUMENT WALLET",
     image: null,
     slug: "docbox",
